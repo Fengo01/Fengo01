@@ -4,11 +4,12 @@
 
 I'm a creative hobbyist and open-mind explorer who loves building thoughtful things with modern tools and AI-assisted workflows. I do this out of pure curiosity and passion for crafting great software — constantly learning, experimenting, and refining along the way.
 
-### 🛠️ What I work with
+### 🛠️ My Setup & Tools
 
-- **Core:** Rust, JavaScript / TypeScript
-- **Styling & Design:** CSS
-- **Workflow:** AI-assisted development & creative prototyping
+- **AI Workflow:** Claude Code as my primary driver for the entire development process
+- **Skills & Extensions:** Graphify, Grill Me, Agent Skills, Superpowers, Ponytail, a bit of Omni Route, and custom project-specific skills
+- **Dev Environment:** Windows PC for day-to-day development
+- **Testing & Homelab:** Multiple Proxmox servers running Linux environments for testing and experiments
 
 ### 🤝 Let's connect & collaborate
 
@@ -31,11 +32,12 @@ I'm a creative hobbyist and open-mind explorer who loves building thoughtful thi
 
 Ich bin ein kreativer Hobby-Entwickler und offen für Neues – ich liebe es, durchdachte Projekte mit modernen Tools und KI-gestützten Workflows umzusetzen. Ich mache das aus purer Neugier und Leidenschaft: ständig am Lernen, Ausprobieren und Verbessern.
 
-### 🛠️ Womit ich arbeite
+### 🛠️ Mein Setup & meine Tools
 
-- **Core:** Rust, JavaScript / TypeScript
-- **Styling & Design:** CSS
-- **Workflow:** KI-gestützte Entwicklung & kreatives Prototyping
+- **KI-Workflow:** Claude Code als Hauptwerkzeug für den gesamten Entwicklungsprozess
+- **Skills & Erweiterungen:** Graphify, Grill Me, Agent Skills, Superpowers, Ponytail, etwas Omni Route sowie eigene projektbezogene Skills
+- **Entwicklung:** Windows-Rechner für den täglichen Dev-Workflow
+- **Testing & Homelab:** Mehrere Proxmox-Server mit Linux-Umgebungen zum Testen und Experimentieren
 
 ### 🤝 Austausch & Zusammenarbeit
 
