@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Fengo01 👋
 
-<!--
-**Fengo01/Fengo01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ✨ Turning creative ideas into code
 
-Here are some ideas to get you started:
+I'm a creative hobbyist and open-mind explorer who loves building thoughtful things with modern tools and AI-assisted workflows. I do this out of pure curiosity and passion for crafting great software — constantly learning, experimenting, and refining along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ What I work with
+
+- **Core:** Rust, JavaScript / TypeScript
+- **Styling & Design:** CSS
+- **Workflow:** AI-assisted development & creative prototyping
+
+---
+
+### 🤝 Let's connect & collaborate
+
+- **Open Source:** Big fan of open source and community-driven projects.
+- **Feedback:** Always appreciate honest, constructive feedback on my code and ideas!
+- **Projects:** Open to interesting collaborations and creative side projects *(note: I'm doing this as a hobby and am not looking for job offers).*
+
+---
+
+> *🇩🇪 Kurz auf Deutsch: Hobby-Entwickler aus Leidenschaft. Offen für spannende Projekte, Open Source und ehrliches Feedback – aber nicht auf Jobsuche.*
